@@ -1,4 +1,12 @@
 ![NeuroRisk Banner](banner.png)
+# NeuroRisk Clinical
+
+Clinical decision support platform for Alzheimer's risk assessment  
+*Educational & research use only.*
+
+---
+
+🚀 Live App: [neurorisk-clinical-pro.streamlit.app](https://neurorisk-clinical-pro.streamlit.app)
 # 🧠 NeuroRisk Clinical — Premium Clinical Decision Support
 
 High-accuracy educational platform for early Alzheimer's risk assessment.
