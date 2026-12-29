@@ -6,7 +6,7 @@ Clinical decision support platform for Alzheimer's risk assessment
 
 ---
 
-🚀 Live App: [neurorisk-clinical-pro.streamlit.app](https://neurorisk-clinical-pro.streamlit.app)
+🚀 Live App: [neurorisk-clinical-pro.streamlit.app](https://neurorisk-clinical-pro.streamlit.app/)
 # 🧠 NeuroRisk Clinical — Premium Clinical Decision Support
 
 High-accuracy educational platform for early Alzheimer's risk assessment.
