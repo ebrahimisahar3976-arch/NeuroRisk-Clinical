@@ -703,3 +703,6 @@ else:
         NeuroRisk Clinical · Educational & Research Use Only · Built with Streamlit
     </div>
     """, unsafe_allow_html=True)
+# Banner
+if Path("banner.png").exists():
+    st.image("banner.png", use_container_width=True)
