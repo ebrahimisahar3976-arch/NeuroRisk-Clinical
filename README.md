@@ -1,3 +1,4 @@
+![NeuroRisk Banner](banner.png)
 # 🧠 NeuroRisk Clinical — Premium Clinical Decision Support
 
 High-accuracy educational platform for early Alzheimer's risk assessment.
