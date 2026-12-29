@@ -16,7 +16,7 @@ from datetime import datetime
 # PATHS & CONSTANTS
 # ─────────────────────────────────────────────────────────────
 BASE = Path(__file__).parent
-MODELS = BASE / "models"
+MODELS = BASE 
 
 FEATURE_ORDER = [
     "Age", "Gender", "Education_Years", "BMI", "MMSE_Score", "CDR_Score",
